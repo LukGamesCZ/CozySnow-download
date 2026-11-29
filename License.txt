@@ -1,0 +1,85 @@
+﻿LICENČNÍ PODMÍNKY
+Cozy Snow Cleanup a Lumivale Launcher
+
+© 2026 AlphaLuk. Všechna práva vyhrazena.
+
+1. Přijetí podmínek
+Instalací nebo spuštěním hry Cozy Snow Cleanup či programu Lumivale Launcher
+(dále „Software“) uživatel s těmito podmínkami souhlasí. Pokud nesouhlasí,
+Software nesmí používat.
+
+2. Autor a pomoc umělé inteligence
+Autorem a tvůrcem Softwaru je AlphaLuk (dále „autor“). Při vývoji
+spolupracoval nástroj Claude Code a mohly být použity i další nástroje umělé
+inteligence.
+To, že Software vznikl s pomocí umělé inteligence, nedává nikomu právo ho bez
+písemného souhlasu autora kopírovat, upravovat, předělávat, šířit ani vydávat
+za svůj. Tyto podmínky platí pro celý Software i všechny jeho části.
+
+3. Co je dovoleno
+Uživatel získává nevýhradní a nepřenosné právo:
+ a) nainstalovat Software na svá zařízení a hrát ho pro osobní, nekomerční účely,
+ b) hrát po síti s ostatními hráči,
+ c) natáčet a vysílat hraní, sdílet videa a obrázky ze hry, a to i s výdělkem
+    z reklam, pokud uvede název hry a autora.
+
+4. Co dovoleno není
+Bez písemného souhlasu autora se nesmí:
+ a) Software ani jeho části prodávat, pronajímat nebo dále šířit,
+ b) Software upravovat, předělávat nebo z něj vytvářet odvozené verze, např.
+    klony, mody, porty na jiná zařízení nebo upravená vydání,
+ c) kopírovat či používat modely, zvuky, obrázky, texty a kód mimo hru,
+ d) Software dekompilovat nebo zpětně analyzovat, s výjimkou případů, kdy to
+    zákon výslovně dovoluje,
+ e) vkládat Software nebo jeho části do nástrojů umělé inteligence za účelem
+    vytvoření kopie, napodobeniny nebo upravené verze, ani je používat
+    k trénování modelů umělé inteligence,
+ f) podvádět, zneužívat chyby nebo zasahovat do serveru a účtů ostatních,
+ g) vydávat Software nebo jeho části za vlastní dílo.
+
+5. Účet a údaje
+Pro přihlášení v launcheru je potřeba účet. V databázi autora se ukládá
+uživatelské jméno, zobrazované jméno, heslo (jen jako otisk, nikoli v čitelné
+podobě), role účtu, jméno a barva postavy ve hře, postup ve hře, získané
+achievementy, odehraný čas s datem posledního hraní a náhodným označením
+počítače a nastavení hry i launcheru. Nepřihlášenému hráči se údaje ukládají
+jen v jeho počítači. Hra po internetu používá služby společnosti Unity pro
+spojení hráčů. O přístup k údajům, jejich opravu nebo smazání účtu lze
+požádat přes kontakty v bodu 13.
+
+6. Role, mince a achievementy
+Role (např. Beta tester nebo VIP), herní mince, vybavení a achievementy nemají
+peněžní hodnotu, nelze je prodat ani směnit a autor je může upravit.
+Zkušební a skryté hry mohou obsahovat chyby.
+
+7. Chování ve hře
+Uživatel nesmí obtěžovat ostatní hráče ani používat urážlivá jména. Při
+porušení podmínek může autor účet omezit nebo zrušit.
+
+8. Software a obsah třetích stran
+Software využívá mimo jiné engine Unity, prostředí Electron a další knihovny.
+Zvuky a další obsah převzatý od jiných autorů zůstávají jejich majetkem a řídí
+se jejich vlastními licencemi. Tyto podmínky na jejich práva nemají vliv.
+
+9. Bez záruky
+Software je poskytován „tak, jak je“. Autor nezaručuje, že poběží bez chyb
+a přerušení, ani že uložený postup nikdy nezanikne.
+
+10. Omezení odpovědnosti
+V rozsahu dovoleném zákonem autor neodpovídá za škody vzniklé používáním
+Softwaru. Práva spotřebitele daná zákonem tím nejsou dotčena.
+
+11. Ukončení a změny
+Licence končí, pokud uživatel podmínky poruší; poté musí Software odstranit.
+Autor může podmínky změnit a o podstatné změně dá vědět v launcheru.
+
+12. Rozhodné právo
+Tyto podmínky se řídí právem České republiky.
+
+13. Kontakt
+Doporučený je Discord server:
+https://discord.gg/ysESJGEx
+Pokud server nefunguje, Discord autora:
+https://discord.com/users/730152173031129178
+E-mail: kontakt@alphaluk.cz (autor ho kontroluje přibližně jednou týdně,
+odpověď proto může trvat déle)
